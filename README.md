@@ -15,10 +15,6 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Issues](https://img.shields.io/badge/补充案例-Welcome-orange.svg)](https://github.com/zhanglove2003/job-hunter-shield/issues/new/choose)
 
-<p align="center">
-  <img src="assets/demo.png" width="880" alt="实际输出示例：JD 潜台词翻译与避雷审查 / Ego 浏览器筛岗汇总">
-</p>
-
 ---
 
 ## 这个 Skill 能做什么
