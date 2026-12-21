@@ -4,7 +4,7 @@ Operational companion to `boss-and-scam-radar.md`. The radar file says **what** 
 
 ## 0. Before Anything
 
-1. **Read the browser manual first.** Run `ego-browser skill` in a shell and read the whole guide up to `[ego-browser:skill] end of guide`. If the output is truncated, write it to a temp file and read it fully. Re-read after context compaction or a tool upgrade. Never improvise browser commands from memory.
+1. **Read the browser manual first.** Run `ego-browser skill` in a shell and read the whole guide up to `[ego-browser:skill] end of guide`. If the output is truncated, write it to a temp file and read it fully. Re-read after context compaction or a tool upgrade. Never improvise browser commands from memory. If `ego-browser` is missing, install ego lite from https://lite.ego.app/ (official skill: https://github.com/citrolabs/ego-lite); if the command exists but `skill` is unknown, run `ego-browser upgrade` first.
 2. **Reuse the user's own logged-in session.** Do not ask for a password, do not export cookies, do not open a second account or an incognito parallel session.
 3. **Read-only boundary.** Browse, filter, and read. Do **not** click 打招呼 / 立即沟通 / 投递简历 / 收藏 unless the user explicitly asks for that in this turn. Greeting text may be drafted for the user to send, never auto-sent.
 4. **Lock the scope before searching** (ask only for what is missing): city, keywords, internship vs full-time, graduation year, degree, acceptable company size, blacklist keywords, and how many listings to inspect this run.

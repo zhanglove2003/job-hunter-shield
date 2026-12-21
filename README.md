@@ -34,6 +34,29 @@
 
 ---
 
+## 依赖：ego lite（只有模式 ③ 需要）
+
+模式 ③ 让 Agent 直接开浏览器读 BOSS直聘、查工商信息，靠的是 [ego lite](https://lite.ego.app/) —— Citro Labs 出的 Chromium 浏览器，命令行 `ego-browser`。它和你共用同一套已登录的浏览环境，Agent 在独立的 Space 里操作，不抢你的标签页。
+
+| 内容 | 地址 |
+|---|---|
+| **下载（官网）** | https://lite.ego.app/ · Windows 10+ x64/Arm64、macOS arm64/x64 |
+| 官方文档 · 快速开始 | https://lite.ego.app/document/zh/docs/quick-start |
+| 官方文档 · Skills | https://lite.ego.app/document/zh/docs/skills |
+| **官方 skill 源码** | https://github.com/citrolabs/ego-lite → `skills/ego-browser/`（含 SKILL.md、`references/install-*.md`、`scripts/install.ps1` / `install.sh`） |
+
+装完在图形界面完成一次 onboarding，命令行就会把 `ego-browser` 注册进 PATH。验收：
+
+```bash
+ego-browser skill    # 能打印出 ego-browser usage guide 就说明装好了
+ego-browser upgrade  # 已装旧版本时用它升级
+```
+
+**用之前先读手册**：跑 `ego-browser skill`，把整份 guide 读到 `[ego-browser:skill] end of guide`（输出被截断就写进临时文件读完），再开始操作页面。本仓库 [ego-browser-runbook.md](skills/job-hunter-shield/references/ego-browser-runbook.md) 的 §0 也是这么要求的 —— ego-browser 不是 Playwright，API 和常见浏览器自动化库不一样，凭记忆瞎写必然出错。
+
+分工：**浏览器怎么用，归官方 ego-browser skill；拿这个浏览器去筛岗、读 JD、查工商、判风险，归本仓库。**
+
+---
 ## 安装
 
 ### 方式一：克隆后放入 Agent 的 skills 目录（Claude Code 等）
