@@ -1,7 +1,7 @@
 # job-hunter-shield · 求职避雷与简历制作 Skill
 
 <p align="center">
-  <img src="assets/hero.jpg" width="360" alt="找工作…好累">
+  <img src="assets/hero.jpg" width="340" alt="鼠鼠在读《小白招聘避雷指南》">
 </p>
 
 > 奸企画饼，役之如奴；伪商设阱，割之若韭。
