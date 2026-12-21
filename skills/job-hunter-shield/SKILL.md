@@ -57,7 +57,7 @@ Read `references/boss-and-scam-radar.md` first, then execute:
 
 ### Mode 3: Ego 浏览器自动化找工作与排雷 (Browser-Driven Boss直聘 Search & Audit)
 
-Read `references/boss-and-scam-radar.md` first, then execute:
+Read `references/boss-and-scam-radar.md` and `references/ego-browser-runbook.md` first, then execute (the runbook holds the actual browser procedure: filter order, per-listing extraction schema, hard filters, scoring bands, batch pacing, stop conditions, output template):
 
 1. **Confirm search criteria if missing**: Check target city, role/keywords, and whether the user is looking for internship or full-time.
 2. **Apply anti-pitfall filters & discovery tactics on Boss直聘**: Use Ego browser (or `web_browser_agent`) to apply safe filters (双休, 五险一金, 100人以上, 3日内活跃, or financing-stage filter 天使轮/A-D轮/已上市), click `×` / 不感兴趣 on bad matches, and use company-homepage mining to uncover better active roles inside good companies.

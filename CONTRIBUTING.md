@@ -33,6 +33,7 @@
 
 - `skills/job-hunter-shield/references/resume-playbook.md` — 简历方法论
 - `skills/job-hunter-shield/references/boss-and-scam-radar.md` — 避雷雷达
+- `skills/job-hunter-shield/references/ego-browser-runbook.md` — 浏览器自动化实操（筛选顺序、字段表、打分、限速、停机）
 - `skills/job-hunter-shield/SKILL.md` — 主流程（改动请说明理由）
 - `data/community-cases.md` — 已核实案例汇总
 - `README.md` — 说明与安装方式

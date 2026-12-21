@@ -1,5 +1,9 @@
 # job-hunter-shield · 求职避雷与简历制作 Skill
 
+<p align="center">
+  <img src="assets/hero.jpg" width="360" alt="找工作…好累">
+</p>
+
 > 天下人苦于招聘，那我们就一起把它改一点。
 
 一个给求职者的 AI Agent Skill：**帮你写出诚实且高转化的简历，并在整条求职链路里系统性避开招聘陷阱。**
@@ -25,6 +29,7 @@
 - **五张避雷雷达**：骗局岗与「黑奴岗」、工商与舆情背调、面试与 Offer 算账、劳动合同红线、兼职与副业割韭菜
 - **14 条 JD 潜台词翻译表** + BOSS直聘 真实薪资折算公式
 - **BOSS直聘 算法打法**：喂养推荐算法、双休/五险一金/规模/活跃度安全筛选、融资阶段筛选法、开场白话术
+- **Ego 浏览器实操 Runbook**：筛选顺序、18 个字段的抽取表、9 条硬性过滤、可复算的 S/A/B/C 打分、批量限速与断点续跑、风控停机条件、工商背调与输出模板
 - **可直接复制的 HR 反问话术库**
 
 ---
@@ -54,7 +59,8 @@ Copy-Item -Recurse -Force .\job-hunter-shield\skills\job-hunter-shield "$env:USE
 ├── SKILL.md
 └── references/
     ├── resume-playbook.md
-    └── boss-and-scam-radar.md
+    ├── boss-and-scam-radar.md
+    └── ego-browser-runbook.md
 ```
 
 ### 方式二：其他 Agent / 手动使用
