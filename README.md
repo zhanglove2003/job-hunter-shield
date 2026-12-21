@@ -62,6 +62,8 @@ ego-browser upgrade  # 已装旧版本时用它升级
 
 分工：**浏览器怎么用，归官方 ego-browser skill；拿这个浏览器去筛岗、读 JD、查工商、判风险，归本仓库。**
 
+> 模式 ③ 的截图不在 README 里：它会读到你的登录态、投递与沟通记录，隐私太多。想验证请自己下载 ego lite 跑一遍。
+
 ---
 ## 安装
 
@@ -136,6 +138,32 @@ Copy-Item -Recurse -Force .\job-hunter-shield\skills\job-hunter-shield "$env:USE
 </p>
 
 截图为真实使用记录，个人信息已打码。
+
+---
+
+## 真实使用：模式 ② JD 人话翻译与避雷审查
+
+把 JD 截图丢进去，一句「帮我翻译一下这个 JD 用人话」：
+
+<p align="center">
+  <img src="assets/mode2-jd-decode.png" width="600" alt="JD 逐条人话翻译：职责原话 → 实际每天在干什么">
+</p>
+
+先给一句话定性（这不是研发岗，是「机器人交付项目的项目管理助理 / PMO 实习生」，不写核心代码、不做算法，主要产出是表和文档），再逐条把职责原话翻成人话。
+
+<p align="center">
+  <img src="assets/mode2-requirements.png" width="600" alt="任职要求潜台词、风险与薪资、结合简历的匹配度">
+</p>
+
+再往下是任职要求潜台词、风险与薪资（绿色正常 JD、市场参考 150-250 元/天），以及结合你简历的匹配度与方向提醒 —— 这是项目管理岗，不是嵌入式研发，投之前先想清楚。
+
+---
+
+## 真实使用：模式 ③（为什么没有截图）
+
+模式 ③ 是让 Ego 浏览器直接读 BOSS直聘：它会碰到你的**登录态、投递记录、沟通记录和简历原文**，隐私密度太高，不适合公开截图。
+
+想知道它长什么样，请自己下载 [ego lite](https://lite.ego.app/) 跑一遍 —— 筛选口径、字段抽取表、打分规则与输出模板都在 [ego-browser-runbook.md](skills/job-hunter-shield/references/ego-browser-runbook.md) 里，跑出来的就是你所在城市、你自己简历对应的那份清单。
 
 ---
 
