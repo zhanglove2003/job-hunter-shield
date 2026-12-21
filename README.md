@@ -4,9 +4,9 @@
   <img src="assets/hero.jpg" width="360" alt="找工作…好累">
 </p>
 
-> 天下皆苦招聘，吾辈共易分毫，
 > 奸企画饼，役之如奴；伪商设阱，割之若韭。
-> 虚言满纸，唯见苛榨之风；巧术百端，尽是敛财之局
+> 虚言满纸，唯见苛榨之风；巧术百端，尽是敛财之局。
+> 天下皆苦招聘，吾辈共易分毫。
 
 一个给求职者的 AI Agent Skill：**帮你写出诚实且高转化的简历，并在整条求职链路里系统性避开招聘陷阱。**
 面向在校生、应届生、零经验转行者，也面向所有被招聘信息差坑过的人。
@@ -14,6 +14,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Issues](https://img.shields.io/badge/补充案例-Welcome-orange.svg)](https://github.com/zhanglove2003/job-hunter-shield/issues/new/choose)
+
+<p align="center">
+  <img src="assets/demo.png" width="880" alt="实际输出示例：JD 潜台词翻译与避雷审查 / Ego 浏览器筛岗汇总">
+</p>
 
 ---
 
@@ -90,7 +94,7 @@ Copy-Item -Recurse -Force .\job-hunter-shield\skills\job-hunter-shield "$env:USE
 
 ### 方式二：其他 Agent / 手动使用
 
-任何能读文件的 Agent 都可以直接用：把 [SKILL.md](skills/job-hunter-shield/SKILL.md) 交给它，并允许它按需读取 `references/` 下的两个参考文件。
+任何能读文件的 Agent 都可以直接用：把 [SKILL.md](skills/job-hunter-shield/SKILL.md) 交给它，并允许它按需读取 `references/` 下的三个参考文件。
 `SKILL.md` 的 frontmatter 里写的是 `allowed-tools: google web_browser_agent`（Google AI Studio / Gemini 的写法），换成你所用 Agent 的搜索与浏览器工具名即可，正文逻辑不变。
 
 ### 方式三：只想自己看
