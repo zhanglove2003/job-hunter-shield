@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 涉及隐私 / 需要私下沟通
+    url: https://github.com/zhanglove2003/job-hunter-shield/security/advisories/new
+    about: 如果内容包含可识别个人身份的信息，请不要公开发 Issue。
+  - name: 📖 先读贡献指南
+    url: https://github.com/zhanglove2003/job-hunter-shield/blob/main/CONTRIBUTING.md
+    about: 三条硬要求：隐去隐私、说清核实程度、别写人身攻击。

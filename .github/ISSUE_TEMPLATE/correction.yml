@@ -1,0 +1,42 @@
+name: 🛠 纠错与规则改进
+description: 现有规则有误、过时、不适用于你的行业，或者有更好的判断口径
+title: "[纠错] "
+labels: ["correction"]
+body:
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 涉及哪部分
+      options:
+        - 简历 Playbook（references/resume-playbook.md）
+        - 避雷雷达（references/boss-and-scam-radar.md）
+        - 主流程（SKILL.md）
+        - README / 安装说明
+        - 社区案例（data/community-cases.md）
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 现在的写法是什么
+      placeholder: 粘贴原文或小节标题
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: 问题在哪
+      placeholder: 例如：这条规则只适用于互联网，制造业校招场景下会误判
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议怎么改
+    validations:
+      required: true
+  - type: input
+    id: basis
+    attributes:
+      label: 依据（链接、经历、法规条文等）

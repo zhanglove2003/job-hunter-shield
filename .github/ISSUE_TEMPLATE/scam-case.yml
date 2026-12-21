@@ -1,0 +1,90 @@
+name: 🚩 补充避雷案例 / 问题公司
+description: 提交你亲历或核实过的招聘陷阱：招转培、培训贷、外包冒充直招、试用期白嫖、兼职刷单、副业割韭菜……
+title: "[案例] 公司名 / 岗位名"
+labels: ["case:scam", "needs-verification"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **提交前请确认三件事**：
+        1. 已隐去自己和他人的隐私（身份证、手机号、简历原件、内推码、工号、HR 姓名）
+        2. 已说明核实程度（亲历 / 他人亲历 / 公开信息可查 / 传闻）
+        3. 只写「发生了什么、证据是什么、后来者怎么办」，不写人身攻击
+        更多说明见 [CONTRIBUTING.md](https://github.com/zhanglove2003/job-hunter-shield/blob/main/CONTRIBUTING.md)。
+  - type: input
+    id: company
+    attributes:
+      label: 公司名称
+      description: 尽量写工商全称；只知道简称就写简称并注明
+      placeholder: 例如：XX（南京）科技有限公司
+    validations:
+      required: true
+  - type: input
+    id: job
+    attributes:
+      label: 岗位名称
+      placeholder: 例如：嵌入式软件工程师（实习）
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 陷阱类型（可多选）
+      multiple: true
+      options:
+        - 招转培 / 培训贷
+        - 外包冒充直招
+        - 试用期白嫖 / 恶意延长试用
+        - 挂羊头卖狗肉（JD 与实岗不符）
+        - 金融 / 保险引流转销售
+        - 黑平台交易员
+        - 黑中介 / 骗取体检费押金
+        - 耗材岗（新媒体、语音主播、游戏托等）
+        - 兼职刷单 / 副业割韭菜课
+        - 薪资造假 / 拖欠工资
+        - 违法合同条款（如试用期不交社保）
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 经过与证据
+      description: 时间线 + HR/JD 原话 + 证据链接。原话最有价值，黑话是共通的
+      placeholder: |
+        2026-XX：在 BOSS直聘 投递「嵌入式软件工程师」，HR 邀约面试。
+        HR 原话：「先来我们这里培训三个月，转正后从工资里扣。」
+        证据：聊天截图 / 招聘页面链接 / 工商信息链接 / 裁判文书链接
+      value: ""
+    validations:
+      required: true
+  - type: textarea
+    id: counter
+    attributes:
+      label: 给后来者的建议 / 反问话术
+      description: 你希望当时有人告诉你的那句话
+  - type: dropdown
+    id: verification
+    attributes:
+      label: 核实程度
+      options:
+        - 本人亲历
+        - 他人亲历（已获授权）
+        - 公开信息可查（附链接）
+        - 传闻，尚未核实
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: 城市 / 平台
+      placeholder: 例如：南京 · BOSS直聘
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交确认
+      options:
+        - label: 我已隐去自己和他人的个人隐私信息
+          required: true
+        - label: 我理解本仓库仅作风险提示、不构成法律意见，也不受理名誉纠纷
+          required: true

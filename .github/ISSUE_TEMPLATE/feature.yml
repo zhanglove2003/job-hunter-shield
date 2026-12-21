@@ -1,0 +1,30 @@
+name: 💡 新想法 / 新模式
+description: 新的使用场景、新的避雷雷达、新的输出格式，或者翻译成别的语言
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么问题
+      placeholder: 例如：想加一个「群面 / 面试后等通知阶段要不要催」的判断流程
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你设想的做法
+  - type: textarea
+    id: alternative
+    attributes:
+      label: 有没有考虑过的替代方案 / 你试过什么
+  - type: dropdown
+    id: willing
+    attributes:
+      label: 你愿意自己提 PR 实现吗？
+      options:
+        - 愿意，我可以写文档
+        - 愿意，但我需要人带一下
+        - 我只是提想法
+    validations:
+      required: true

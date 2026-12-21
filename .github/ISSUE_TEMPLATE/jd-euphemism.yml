@@ -1,0 +1,61 @@
+name: 💬 新增 / 修正 JD 潜台词词条
+description: 补充一条招聘黑话翻译，或修正现有的翻译表
+title: "[潜台词] 原话 → 翻译"
+labels: ["euphemism"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        现有翻译表在 [references/boss-and-scam-radar.md](https://github.com/zhanglove2003/job-hunter-shield/blob/main/skills/job-hunter-shield/references/boss-and-scam-radar.md) 第 2.5 节。
+  - type: input
+    id: phrase
+    attributes:
+      label: JD / HR 原话
+      placeholder: 例如：抗压能力强，能适应快节奏
+    validations:
+      required: true
+  - type: textarea
+    id: truth
+    attributes:
+      label: 真实含义
+      placeholder: 例如：常态加班且大概率没有加班费
+    validations:
+      required: true
+  - type: textarea
+    id: ask
+    attributes:
+      label: 建议的反问话术
+      description: 可以直接复制发给 HR 的那种
+      placeholder: 例如：「请问这个岗位最近三个月的平均下班时间是几点？周末加班频率如何？」
+  - type: dropdown
+    id: risk
+    attributes:
+      label: 风险等级
+      options:
+        - 高危（直接放弃）
+        - 中危（必须核实）
+        - 低危（仅提示）
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 出处（可脱敏）
+      placeholder: 例如：BOSS直聘 JD 原文 / 某公司 HR 聊天记录
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 这是新增还是修正？
+      options:
+        - 新增词条
+        - 修正现有词条的翻译或风险等级
+        - 修正建议的反问话术
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交确认
+      options:
+        - label: 我已隐去公司内部人员姓名、个人身份信息等隐私
+          required: true
