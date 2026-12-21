@@ -115,6 +115,30 @@ Copy-Item -Recurse -Force .\job-hunter-shield\skills\job-hunter-shield "$env:USE
 
 ---
 
+## 真实使用：模式 ① 审简历
+
+在 OpenCode 里装上本仓库的 skill，然后一句「看看我的简历如何优化？」：
+
+<p align="center">
+  <img src="assets/mode1-install.png" width="820" alt="在 OpenCode 里安装 job-hunter-shield skill">
+</p>
+
+它不会回一句「写得不错」，而是先核对 PDF 版式、GitHub 主页与仓库是否真实可访问，再给总评：
+
+<p align="center">
+  <img src="assets/mode1-audit-1.png" width="820" alt="简历总评：真实性、项目含量、版式、可读性、到岗信息、量化口径">
+</p>
+
+然后逐条给可执行的改法 —— 技术黑话翻成痛点→动作→结果的白话、量化数据补口径、仓库改名与完善门面：
+
+<p align="center">
+  <img src="assets/mode1-audit-2.png" width="820" alt="逐条改写建议：黑话翻白话、量化口径、GitHub 仓库改名">
+</p>
+
+截图为真实使用记录，个人信息已打码。
+
+---
+
 ## 它不会做什么（重要）
 
 - **不帮你造假**：伪造学历、把二本写成一本、编造不存在的公司实习 —— 会直接拒绝，并给一个诚实的替代方案。
